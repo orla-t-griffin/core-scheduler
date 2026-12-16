@@ -1,0 +1,9 @@
+# local ignores - orla-t-griffin
+*.log
+coverage/
+.pytest_cache/
+*.swo
+Thumbs.db
+node_modules/
+dist/
+.DS_Store
